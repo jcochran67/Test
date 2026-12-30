@@ -1,0 +1,58 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Security: Scan Repo for Secrets (gitleaks)",
+      "type": "shell",
+      "command": "gitleaks detect --source . --verbose",
+      "group": "test",
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared",
+        "clear": true
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Security: Scan Staged Changes (gitleaks)",
+      "type": "shell",
+      "command": "gitleaks protect --staged --verbose",
+      "group": "test",
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared",
+        "clear": true
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Git: Status & Branch Summary",
+      "type": "shell",
+      "command": "git status -sb; Write-Host '---'; git log -n 5 --oneline",
+      "group": "none",
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Git: Safe Sync Check (Fetch + Status)",
+      "type": "shell",
+      "command": "git fetch --prune && git status -sb",
+      "group": "none",
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Project: Placeholder Lint/Build",
+      "type": "shell",
+      "command": "Write-Host 'Replace with project-specific lint/build command (e.g. npm run build or ruff check .)'",
+      "group": "build",
+      "problemMatcher": []
+    }
+  ]
+}
