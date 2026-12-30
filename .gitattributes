@@ -1,0 +1,8 @@
+# Auto-detect text files and normalize to LF in the Git object database
+* text=auto
+
+# Enforce LF on shell scripts, Git hooks, and YAML workflows/configs
+*.sh text eol=lf
+.githooks/* text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
