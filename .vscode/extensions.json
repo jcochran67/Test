@@ -1,0 +1,10 @@
+{
+  "recommendations": [
+    "google.google-antigravity",
+    "eamodio.gitlens",
+    "github.vscode-pull-request-github",
+    "esbenp.prettier-vscode",
+    "dbaeumer.vscode-eslint",
+    "charliermarsh.ruff"
+  ]
+}
