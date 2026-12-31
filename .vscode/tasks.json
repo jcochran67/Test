@@ -39,7 +39,7 @@
     {
       "label": "Git: Safe Sync Check (Fetch + Status)",
       "type": "shell",
-      "command": "git fetch --prune && git status -sb",
+      "command": "git fetch --prune; if ($?) { git status -sb }",
       "group": "none",
       "presentation": {
         "reveal": "always",
